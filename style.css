@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+.site-header {
+  background: linear-gradient(135deg, #1d4ed8, #0f172a);
+  color: #fff;
+  text-align: center;
+  padding: 34px 16px;
+}
+.site-header h1 { margin: 0 0 8px; }
+.site-header p { margin: 0; }
+.layout {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr) minmax(120px, 180px);
+  gap: 18px;
+  max-width: 1280px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+.ad-box, .card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+}
+.ad-box {
+  min-height: 280px;
+  padding: 10px;
+}
+.app { min-width: 0; }
+.card { padding: 24px; }
+.hidden { display: none; }
+.lead, .empty { color: #64748b; }
+.actions { margin: 16px 0 22px; }
+.button-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.muted-box {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 12px;
+  min-height: 54px;
+}
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:hover { opacity: .88; }
+button:disabled { cursor: not-allowed; opacity: .85; }
+.primary { background: #dc2626; }
+.category-btn { background: #0f766e; }
+.exam-btn { background: #334155; }
+.status {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  background: #eef2ff;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+.exam-title {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #075985;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-weight: 700;
+}
+#question { line-height: 1.6; }
+.choice {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #f1f5f9;
+  color: #111827;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+.choice.correct { background: #16a34a; color: #fff; }
+.choice.wrong { background: #dc2626; color: #fff; }
+.result {
+  font-weight: 700;
+  margin-top: 14px;
+  line-height: 1.7;
+}
+.final-score {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .ad-box { min-height: 120px; }
+}
